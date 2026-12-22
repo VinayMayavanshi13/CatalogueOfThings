@@ -30,6 +30,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [ ]  A Gentle Introduction to Unqualified Reservations - Mencius Moldbug
 - [ ]  A Gentleman in Moscow - Amor Towles
 - [ ]  A Girl is a Half-formed Thing -Eimear McBride
+- [x]  AI 2041 - Kai-Fu Lee
 - [ ]  AI Superpowers - Kai-Fu Lee
 - [ ]  Akbar - Ira Mukhoty
 - [ ]  Alice in Wonderland - Lewis Carroll 
@@ -277,6 +278,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 
 - [ ]  Machete Season - Jean Hatzfeld (A short book about the Rwandan genocide)
 - [ ]  Mad Money Journey - Mehrab Irani
+- [x]  Mahagatha 100 Tales from the Puranas - Satyarth Nayak
 - [x]  Make it Stick - Henry L. Roediger III, Mark A. McDaniel, and Peter C. Brown
 - [ ]  Man And His Symbols - Carl Jung
 - [ ]  Mandate: Will of the People - Vir Sanghvi
@@ -302,6 +304,8 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 
 - [ ]  Narcopolis - Jeet Thayil
 - [ ]  Narrative Economics - Robert J. Shiller
+- [x]  Nexus: A Brief History of Information Networks from the Stone Age to AI - Yuval Noah Harari
+- [x]  Nietzsche A Philosophical Biography - Rüdiger Safranski
 - [ ]  No Bad Parts: Healing Trauma and Restoring Wholeness with the Internal Family Systems Model - Richard Schwartz
 - [ ]  Nobody Wants to Read Your Sh*t - Steven Pressfield
 - [ ]  No Logo: No Space, No Choice, No Jobs - Naomi Klein
@@ -418,6 +422,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [x]  The Art Of Public Speaking - Dale Carnegie
 - [ ]  The Art of Readable Writing: With the Flesch Readability Formula
 - [ ]  The Art of Strategy - Avinash J Dixit & Barry J Nalebuff
+- [x]  The Art Of Travel - Alain De Botton
 - [ ]  The Art of War - Sun Tzu
 - [x]  The Astavakra Mahageeta, Vol 1
 - [ ]  The Automatic Millionaire - David Bach
@@ -440,6 +445,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [ ]  The Brother’s Karamazov - Fyodor Dostoevsky
 
 - [ ]  The Catcher in the Rye - J. D. Salinger
+- [x]  The Chaos Machine - Max Fisher
 - [ ]  The China Study - T. Colin Campbell
 - [ ]  The Choice - Dr. Edith Eger
 - [ ]  The Coaching Habit - Michael Bungay Stanier
@@ -587,6 +593,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [ ]  The Selfish Gene - Richard Dawkins
 - [ ]  The Silk Roads - Peter Frankopan
 - [ ]  The Singularity Is Near: When Humans Transcend Biology - Ray Kurzweil
+- [x]  The Skincare Bible - Anjali Mahto
 - [ ]  The Social Animal - David Brook
 - [ ]  The Song of Achilles - Madelline Miller
 - [ ]  The Soul of Marionette - John Gray
@@ -785,10 +792,10 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [ ]  An Given Sunday (1999)
 - [ ]  Ankur
 - [x]  Annayum Rasoolum (2013)
-- [ ]  Annihilation
+- [x]  Annihilation (2018)
 - [x]  Anora (2024)
 - [x]  Apocalypto (2006)
-- [ ]  Apollo 13
+- [x]  Apollo 13 (1995)
 - [ ]  A Prophet (2009)
 - [x]  A Quiet Place (2018)
 - [x]  Ardh Satya (1983)
@@ -1237,8 +1244,8 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [x]  Pirates of the Caribbean: The Curse of the Black Pearl (2003)
 - [x]  Pirates of the Caribbean: Dead Man's Chest (2006)
 - [x]  Pirates of the Caribbean: At World's End (2007)
-- [ ]  Pirates of the Caribbean: On Stranger Tides (2011)
-- [ ]  Pirates of the Caribbean: Dead Men Tell No Tales (2017)
+- [x]  Pirates of the Caribbean: On Stranger Tides (2011)
+- [x]  Pirates of the Caribbean: Dead Men Tell No Tales (2017)
 - [x]  PK (2014)
 - [x]  Planet Of The Apes (2001)
 - [x]  Ponniyin Selvan I & II (2022, 2023)
@@ -1439,7 +1446,6 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [ ]  The Last King of Scotland (2006)
 - [x]  The Last Samurai (2003)
 - [ ]  The Last Temptation Of Christ(1988)
-- [ ]  The Legend of Bhagat Singh
 - [x]  The Lighthouse (2019) - Do not f*#%ing understood it.
 - [ ]  The Lives of Others (2006)
 - [ ]  The Lizard (2004)
@@ -1463,7 +1469,6 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [ ]  The Platform (2019)
 - [x]  The Prestige (2006)
 - [ ]  The Proposition (2005)
-- [ ]  The Pursuit of Happyness
 - [x]  The Raid (2011)
 - [x]  The Reader (2008)
 - [x]  The Revenant (2015)
@@ -1514,7 +1519,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [x]  Titane (2021)
 - [ ]  Tom at the farm
 - [ ]  Too Old To Die Young
-- [ ]  Top Gun (1986)
+- [x]  Top Gun (1986)
 - [x]  Top Gun Maverick (2022)
 - [x]  Tourist Family (2025)
 - [x]  Train Dreams (2025)
@@ -1623,7 +1628,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [x]  Band Of Brothers [2001]
 - [ ]  Barry
 - [x]  Baby Reinder [2024]
-- [ ]  Banshee 
+- [x]  Banshee [Season 1 Unfinished]
 - [x]  Better Call Saul [2015-2022]
 - [ ]  Black Mirror
 - [x]  Breaking Bad [2008-2013]
@@ -1632,7 +1637,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [ ]  CAT
 - [x]  Chernobyl [2019]
 - [x]  Criminal Injustice 
-- [ ]  Curb Your Enthusiasm
+- [x]  Curb Your Enthusiasm [Season 1 Unfinished]
 
 - [x]  Dahan [2022]
 - [ ]  Daredevil
@@ -1680,7 +1685,7 @@ Welcome to the "Catalogue of Things" repository! This is a place where you can f
 - [x]  Prison Break [2005-2017]
 - [ ]  Presumed Innocent
 
-- [ ]  Rectify
+- [x]  Rectify [Season 1 Unfinished]
 - [x]  Rocket Boys [2022-2023]
 - [ ]  Rome
 - [x]  Rudra [2022]
